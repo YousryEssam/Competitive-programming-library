@@ -56,23 +56,19 @@
 
     const normalise = (value) => value.toLowerCase().replace(/\s+/g, ' ').trim();
 
-    function matches(haystack, needle) {
-      if (haystack.includes(needle)) return true;
-      // subsequence match: "zfun" finds "z-function"
-      let i = 0;
-      for (const char of haystack) {
-        if (char === needle[i]) i += 1;
-        if (i === needle.length) return true;
-      }
-      return false;
+    // Every word of the query has to appear somewhere in the snippet's text,
+    // so "segment tree" finds the segment trees and nothing else.
+    function matches(haystack, words) {
+      return words.every((word) => haystack.includes(word));
     }
 
     function filter() {
       const query = normalise(input.value);
+      const words = query.split(' ').filter(Boolean);
       visible = [];
       for (const row of rows) {
         const haystack = row.dataset.search || '';
-        const show = query === '' || matches(haystack, query);
+        const show = words.length === 0 || matches(haystack, words);
         row.hidden = !show;
         if (show) visible.push(row);
       }
