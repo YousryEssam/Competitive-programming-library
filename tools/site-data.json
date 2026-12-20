@@ -1,0 +1,302 @@
+{
+ "$comment": "Inputs for tools/build.mjs. pdfPages: the page each snippet is printed on in 'Reference 2024 For ECPC.pdf', built from the PDF table of contents and checked against the page text. compile: the last syntax-only compile check, written by tools/check-snippets.mjs; snippets missing here were not checked.",
+ "pdfPages": {
+  "Template/Template.cpp": 5,
+  "Math/Equations.txt": 6,
+  "Math/GCD.cpp": 6,
+  "Math/LCM": 6,
+  "Math/optimized Round Ceil.cpp": 6,
+  "Math/Fast Power.cpp": 7,
+  "Math/sum Power.cpp": 7,
+  "Math/Is Prime.cpp": 7,
+  "Math/LinearSieve.cpp": 8,
+  "Math/Fast Prime Factorization.cpp": 8,
+  "Math/Cout Divisors of N Fast.cpp": 9,
+  "Math/Divisors Of N.cpp": 9,
+  "Math/Generate All Divisors From 1 to N.cpp": 10,
+  "Math/Generate Prime divisors from 1 to N.cpp": 10,
+  "Math/Get Sorted Devisors.cpp": 10,
+  "Math/Big Sum and Multiply and Divisibility.cpp": 11,
+  "Math/NPR.cpp": 13,
+  "Math/NCR.cpp": 13,
+  "Math/NCR pre Calac.cpp": 13,
+  "Math/Extended Euclidean GCD.cpp": 14,
+  "Math/Mod Inverse.cpp": 14,
+  "Math/Mod Inverse2.cpp": 14,
+  "Math/Quadratic Equation.cpp": 15,
+  "Data Structures/Ordered Set.cpp": 16,
+  "Data Structures/Ordered Map.cpp": 16,
+  "Data Structures/Segment Tree Lazy.cpp": 17,
+  "Data Structures/MCS Segment Tree.cpp": 18,
+  "Data Structures/sparse table.cpp": 20,
+  "Graphs/Graph Data structures/DSU.cpp": 21,
+  "Graphs/Graph Data structures/DSU (Struct).cpp": 21,
+  "Graphs/Graph Data structures/DSU at Groups.cpp": 22,
+  "Graphs/Shortest Path Algorithms/Dijkstra.cpp": 23,
+  "Graphs/Shortest Path Algorithms/Dijkstra with struct.cpp": 24,
+  "Graphs/Shortest Path Algorithms/Dijkstra2D.cpp": 25,
+  "Graphs/Shortest Path Algorithms/Bellman (negative cycles).cpp": 26,
+  "Graphs/Shortest Path Algorithms/Bellman (find SP & return it).cpp": 27,
+  "Graphs/Shortest Path Algorithms/Floyd.cpp": 28,
+  "Graphs/Miscellaneous Graphs/Topological Sort.cpp": 30,
+  "Graphs/Miscellaneous Graphs/BFS 01.cpp": 31,
+  "Graphs/Miscellaneous Graphs/Longest Path in tree.cpp": 32,
+  "Graphs/Miscellaneous Graphs/Minimum Spanning Tree (MST).cpp": 33,
+  "Graphs/Miscellaneous Graphs/Tarjan.cpp": 34,
+  "Bits/Bits.cpp": 35,
+  "Dynamic Programming/Digits.cpp": 38,
+  "Dynamic Programming/Knapsack2.cpp": 39,
+  "Dynamic Programming/Buliding.cpp": 40,
+  "Dynamic Programming/Longest Plandrom sub-sequence with Build.cpp": 40,
+  "Dynamic Programming/LPS lexicographically.cpp": 41,
+  "Geometry/Geometry Notes.txt": 42,
+  "Geometry/General Geometry.cpp": 43,
+  "Geometry/Geometry 2D.cpp": 43,
+  "Strings/Hashing.cpp": 45,
+  "Strings/Z-Function.cpp": 46,
+  "Miscellaneous/UsefulFacts.txt": 47,
+  "Miscellaneous/AllSubArraySum.cpp": 48,
+  "Miscellaneous/Coordinate Copmression.cpp": 48,
+  "Miscellaneous/Big Int.cpp": 49,
+  "Miscellaneous/LIS (N-log(N)).cpp": 51,
+  "Miscellaneous/Max Histogram Area.cpp": 53,
+  "Miscellaneous/Trailing Zeros Of Factorial N.cpp": 53,
+  "Miscellaneous/Meet in the midel.cpp": 54,
+  "Miscellaneous/Max Sum of subarray.cpp": 55,
+  "Miscellaneous/Negative Base Converter.cpp": 55,
+  "Miscellaneous/Next Greater Element.cpp": 56,
+  "Miscellaneous/Number systems conversions.cpp": 56,
+  "Miscellaneous/Pascal's Triangle.cpp": 57,
+  "Miscellaneous/Prefix Sum 2D.cpp": 57,
+  "Miscellaneous/Rotate Matrix right.cpp": 58,
+  "Miscellaneous/Sum all Divisors in rang 1 to X.cpp": 58,
+  "Miscellaneous/Th-Number Does not have Digit X.cpp": 58,
+  "Miscellaneous/Sum all XOR sub arrays.cpp": 59,
+  "Miscellaneous/Ternary Search.cpp": 60
+ },
+ "compile": {
+  "checked": {
+   "at": "2026-12-20",
+   "commit": "0843e2390f02684123e05407249fc46b6849790c",
+   "command": "g++ -std=c++17 -fsyntax-only"
+  },
+  "snippets": {
+   "Bits/Bits.cpp": {
+    "compiles": true
+   },
+   "Data Structures/MCS Segment Tree.cpp": {
+    "compiles": true
+   },
+   "Data Structures/Ordered Map.cpp": {
+    "compiles": true
+   },
+   "Data Structures/Ordered Set.cpp": {
+    "compiles": true
+   },
+   "Data Structures/Segment Tree Lazy.cpp": {
+    "compiles": true
+   },
+   "Data Structures/sparse table.cpp": {
+    "compiles": true
+   },
+   "Dynamic Programming/Buliding.cpp": {
+    "compiles": true
+   },
+   "Dynamic Programming/Digits.cpp": {
+    "compiles": true
+   },
+   "Dynamic Programming/Knapsack2.cpp": {
+    "compiles": true
+   },
+   "Dynamic Programming/LPS lexicographically.cpp": {
+    "compiles": true
+   },
+   "Dynamic Programming/Longest Plandrom sub-sequence with Build.cpp": {
+    "compiles": true
+   },
+   "Dynamic Programming/Nested.cpp": {
+    "compiles": false,
+    "error": "error: redefinition of 'int n'"
+   },
+   "Geometry/General Geometry.cpp": {
+    "compiles": false,
+    "error": "error: 'pointOnLine' was not declared in this scope"
+   },
+   "Geometry/Geometry 2D.cpp": {
+    "compiles": true
+   },
+   "Graphs/Graph Data structures/DSU (Struct).cpp": {
+    "compiles": true
+   },
+   "Graphs/Graph Data structures/DSU at Groups.cpp": {
+    "compiles": false,
+    "error": "error: expected unqualified-id before 'for'"
+   },
+   "Graphs/Graph Data structures/DSU.cpp": {
+    "compiles": true
+   },
+   "Graphs/Miscellaneous Graphs/BFS 01.cpp": {
+    "compiles": true
+   },
+   "Graphs/Miscellaneous Graphs/Longest Path in tree.cpp": {
+    "compiles": false,
+    "error": "error: redefinition of 'int n'"
+   },
+   "Graphs/Miscellaneous Graphs/Minimum Spanning Tree (MST).cpp": {
+    "compiles": true
+   },
+   "Graphs/Miscellaneous Graphs/Tarjan.cpp": {
+    "compiles": false,
+    "error": "error: redefinition of 'int n'"
+   },
+   "Graphs/Miscellaneous Graphs/Topological Sort.cpp": {
+    "compiles": false,
+    "error": "error: redefinition of 'int n'"
+   },
+   "Graphs/Shortest Path Algorithms/Bellman (find SP & return it).cpp": {
+    "compiles": false,
+    "error": "error: redefinition of 'int n'"
+   },
+   "Graphs/Shortest Path Algorithms/Bellman (negative cycles).cpp": {
+    "compiles": false,
+    "error": "error: redefinition of 'int n'"
+   },
+   "Graphs/Shortest Path Algorithms/Dijkstra with struct.cpp": {
+    "compiles": true
+   },
+   "Graphs/Shortest Path Algorithms/Dijkstra.cpp": {
+    "compiles": true
+   },
+   "Graphs/Shortest Path Algorithms/Dijkstra2D.cpp": {
+    "compiles": true
+   },
+   "Graphs/Shortest Path Algorithms/Floyd.cpp": {
+    "compiles": false,
+    "error": "error: redefinition of 'std::vector<std::vector<long long int> > edg'"
+   },
+   "Math/Big Sum and Multiply and Divisibility.cpp": {
+    "compiles": true
+   },
+   "Math/Cout Divisors of N Fast.cpp": {
+    "compiles": true
+   },
+   "Math/Divisors Of N.cpp": {
+    "compiles": true
+   },
+   "Math/Extended Euclidean GCD.cpp": {
+    "compiles": true
+   },
+   "Math/Fast Power.cpp": {
+    "compiles": true
+   },
+   "Math/Fast Prime Factorization.cpp": {
+    "compiles": true
+   },
+   "Math/GCD.cpp": {
+    "compiles": true
+   },
+   "Math/Generate All Divisors From 1 to N.cpp": {
+    "compiles": true
+   },
+   "Math/Generate Prime divisors from 1 to N.cpp": {
+    "compiles": true
+   },
+   "Math/Get Sorted Devisors.cpp": {
+    "compiles": true
+   },
+   "Math/Is Prime.cpp": {
+    "compiles": true
+   },
+   "Math/LinearSieve.cpp": {
+    "compiles": true
+   },
+   "Math/Mod Inverse.cpp": {
+    "compiles": true
+   },
+   "Math/Mod Inverse2.cpp": {
+    "compiles": true
+   },
+   "Math/NCR pre Calac.cpp": {
+    "compiles": true
+   },
+   "Math/NCR.cpp": {
+    "compiles": true
+   },
+   "Math/NPR.cpp": {
+    "compiles": true
+   },
+   "Math/Quadratic Equation.cpp": {
+    "compiles": true
+   },
+   "Math/optimized Round Ceil.cpp": {
+    "compiles": true
+   },
+   "Math/sum Power.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/AllSubArraySum.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Big Int.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Coordinate Copmression.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/LIS (N-log(N)).cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Max Histogram Area.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Max Sum of subarray.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Meet in the midel.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Negative Base Converter.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Next Greater Element.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Number systems conversions.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Pascal's Triangle.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Prefix Sum 2D.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Rotate Matrix right.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Sum all Divisors in rang 1 to X.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Sum all XOR sub arrays.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Ternary Search.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Th-Number Does not have Digit X.cpp": {
+    "compiles": true
+   },
+   "Miscellaneous/Trailing Zeros Of Factorial N.cpp": {
+    "compiles": true
+   },
+   "Strings/Hashing.cpp": {
+    "compiles": true
+   },
+   "Strings/Z-Function.cpp": {
+    "compiles": true
+   },
+   "Template/Template.cpp": {
+    "compiles": true
+   }
+  }
+ }
+}
