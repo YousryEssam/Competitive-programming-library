@@ -8,7 +8,7 @@ int  n , m ;
 ///////////////////////////////////////////////////////////
 
 // SCC --> Tarjan 
-int ndfn = 1, n, m;
+int ndfn = 1;
 stack<int> stk;
 vector<vector<int>> adjList;//main graph
 vector<vector<int>> comps; //store all SCC 
@@ -48,11 +48,15 @@ void tarjan(int node)
 void solve()
 {
 	cin >> n >> m;
-	dfn.resize(n + 1, -1);
-	comp.resize(n + 1, -1);
-	adjList.resize(n + 1);
-	inStack.resize(n + 1);
-	lowLink.resize(n + 1);
+	// reset the state so solve() can be called once per test case
+	ndfn = 1;
+	comps.clear();
+	while (!stk.empty()) stk.pop();
+	dfn.assign(n + 1, -1);
+	comp.assign(n + 1, -1);
+	adjList.assign(n + 1, {});
+	inStack.assign(n + 1, 0);
+	lowLink.assign(n + 1, 0);
 	for (int i = 0; i < m; i++)
 	{
 		int a, b; cin >> a >> b;
@@ -60,6 +64,7 @@ void solve()
 	}
 	for (int i = 1; i <= n; i++)
 	{
-		if (~dfn[i]) tarjan(i);
+		// dfn[i] == -1 means "never visited", so this is the only entry point
+		if (dfn[i] == -1) tarjan(i);
 	}
 }

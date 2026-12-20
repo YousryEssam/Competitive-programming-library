@@ -1,25 +1,28 @@
-#include<vector>
+#include<bits/stdc++.h>
 using namespace std ;
 //////////////////////////////////////////////////////////////////
 
 //Ternary Search Discrete
-vector<int>v; //Data , Or you can replace it with some values like bainary search
-bool cost(int val) {
-	// implement cost funcrtion here!!
+//cost(i) is the value of a function that first decreases then increases
+//(a valley) at position i. Replace the body with the real function.
+long long cost(int i) {
+	return (long long)(i - 7) * (i - 7); // example: the minimum is at i = 7
 }
-pair<int, int> ternaryDiscrete() {
+//returns {index of the minimum, the minimum value}
+pair<int, long long> ternaryDiscrete(int n) {
 
-	int left = v[0], right = v.back(); // set your range
+	int left = 0, right = n - 1; // set your range
 	while (right - left > 3) { // We need 4 different positions
-		int g = left + (right - left) / 3, h = left + 2 * (right - left) / 3;
+		int g = left + (right - left) / 3, h = right - (right - left) / 3;
         // use > if f increase then decrease
 		if (cost(g) < cost(h))  right = h;
 		else left = g;
 	}
 
-	int solIdx = left, answer = cost(left++);
+	int solIdx = left;
+	long long answer = cost(left);
 	// iterate on the remaining
-	for (int i = left; i <= right; ++i)	
+	for (int i = left + 1; i <= right; ++i)
 		if (answer > cost(i)) answer = cost(i), solIdx = i;
 	return make_pair(solIdx, answer);
 }

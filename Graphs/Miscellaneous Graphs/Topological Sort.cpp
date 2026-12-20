@@ -8,7 +8,6 @@ int  n , m ;
 ///////////////////////////////////////////////////////////
 
 //Topological Sorting
-int n; // number of vertices
 vector<int> ans;
 vector<bool> visited;
 vector<vector<int>> adj; // adjacency list of graph

@@ -33,8 +33,14 @@ struct DSU{
 };
 
 //////////////////
-for(int i=d.FirstSearch(l);i<=r;i=d.FirstSearch(i))
+// Paint v[l..r] with hi, each index once: after painting i, parent[i] points
+// at i+1, so FirstSearch(i) jumps over everything already painted.
+// Build the DSU with n + 1 nodes so that the sentinel index n + 1 exists.
+void paintRange(DSU& d, vector<int>& v, int l, int r, int hi)
 {
-    v[i]=hi;
-    d.parent[i]=i+1;
+    for(int i=d.FirstSearch(l);i<=r;i=d.FirstSearch(i))
+    {
+        v[i]=hi;
+        d.parent[i]=i+1;
+    }
 }

@@ -3,28 +3,31 @@ using namespace std;
 #define ll long long
 #define sz(x) (int)x.size()
 #define lOO 0x3f3f3f3f3f3f3f3f
+// the first DIRS moves are the 4 orthogonal ones, the rest are the diagonals
 int dx[] = { 0 , 0 , 1,-1 ,-1 ,1 ,-1 , 1 };
 int dy[] = { 1 ,-1 , 0, 0 ,-1 ,1 , 1 ,-1 };
+const int DIRS = 4;
 ///////////////////////////////////////////////////////////
 //Dijkstra  2D
 int n, m;
 vector<vector<int>>grid;
 bool valid(int a, int b) { return a >= 0 && a < n && b >= 0 && b < m; }
-int dijkstra(int sr, int sc, int tr, int tc) {
-    vector<vector<int>>dis(n, vector<int>(m, 2e9));
-    priority_queue<pair<int, pair<int, int>>, vector<pair<int, pair<int, int>>>, 
-        greater<pair<int, pair<int, int>>>>edge;
+ll dijkstra(int sr, int sc, int tr, int tc) {
+    vector<vector<ll>>dis(n, vector<ll>(m, lOO));
+    priority_queue<pair<ll, pair<int, int>>, vector<pair<ll, pair<int, int>>>,
+        greater<pair<ll, pair<int, int>>>>edge;
     dis[sr][sc] = 0;
     edge.push({ dis[sr][sc], {sr,sc} });
     int i, j;
     while (!edge.empty())
     {
-        pair<int, pair<int, int>>root = edge.top();
+        pair<ll, pair<int, int>>root = edge.top();
         edge.pop();
         i = root.second.first, j = root.second.second;
-        if (i == tr && j == tc) return root.first;
+        // an old, already improved entry: skip it before using its value
         if (root.first != dis[i][j]) continue;
-        for (int ndx = 0; ndx < 4; ndx++)
+        if (i == tr && j == tc) return root.first;
+        for (int ndx = 0; ndx < DIRS; ndx++)
         {
             if (valid(i + dx[ndx], j + dy[ndx]))
             {
@@ -37,4 +40,5 @@ int dijkstra(int sr, int sc, int tr, int tc) {
             }
         }
     }
+    return -1; // target is unreachable
 }

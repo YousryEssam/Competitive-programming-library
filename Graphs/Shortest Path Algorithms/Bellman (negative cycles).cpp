@@ -13,14 +13,14 @@ struct edge
     int a, b, cost;
 };
 const int INF = 1000000000;
-int n, m, v, t;// v strat node , t target node
+int v, t;// v strat node , t target node
 vector<edge> e;
 void solve()
 {
     vector<int> d(n, INF);
     d[v] = 0;
     vector<int> p(n, -1);
-    int x;
+    int x = -1;
     for (int i = 0; i < n; ++i)
     {
         x = -1;
