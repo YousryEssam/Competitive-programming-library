@@ -1,5 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
+#define sz(x) (int)x.size()
+#define all(x) x.begin(), x.end()
 ///////////////////////////////////////////////////////////////////
 //Geometry
 typedef complex<double> point;
@@ -26,6 +28,9 @@ enum STATE {
     IN, OUT, BOUNDRY
 };
 
+//lattice helpers
+int GCD(int a, int b) { a = abs(a), b = abs(b); while (b) { a %= b; swap(a, b); } return a; }
+
 // Intersect 
 bool intersect(const point& a, const point& b,
     const point& p, const point& q, point& ret) {
@@ -43,16 +48,17 @@ bool pointOnRay(const point& a, const point& b, const point& p) {
     return dot(vec(a, p), vec(a, b)) > -EPS;
 }
 
+//Point On Line
+bool pointOnLine(const point& a, const point& b, const point& p) {
+    // degenerate case: line is a point
+    return fabs(cross(vec(a, b), vec(a, p))) < EPS;
+}
+
 //Point On Segment
 bool pointOnSegment(const point& a, const point& b, const point& p) {
     //el satr da momken y3mel precision error
     if (!colliner(a, b, p)) return 0;
     return pointOnRay(a, b, p) && pointOnRay(b, a, p);
-}
-//Point On Line
-bool pointOnLine(const point& a, const point& b, const point& p) {
-    // degenerate case: line is a point
-    return fabs(cross(vec(a, b), vec(a, p))) < EPS;
 }
 //Point Line Dist
 double pointLineDist(const point& a, const point& b, const point& p) {
