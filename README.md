@@ -56,27 +56,27 @@ Every snippet in the library, by category, with the complexity its comments stat
 | [sparse table](Data%20Structures/sparse%20table.cpp) | Data Structures | O(1) | 20 |
 | [DSU](Graphs/Graph%20Data%20structures/DSU.cpp) | Graphs | — | 21 |
 | [DSU (Struct)](Graphs/Graph%20Data%20structures/DSU%20%28Struct%29.cpp) | Graphs | — | 21 |
-| [DSU at Groups](Graphs/Graph%20Data%20structures/DSU%20at%20Groups.cpp) <sub>(does not compile yet)</sub> | Graphs | — | 22 |
+| [DSU at Groups](Graphs/Graph%20Data%20structures/DSU%20at%20Groups.cpp) | Graphs | — | 22 |
 | [Dijkstra](Graphs/Shortest%20Path%20Algorithms/Dijkstra.cpp) | Graphs | — | 23 |
 | [Dijkstra with struct](Graphs/Shortest%20Path%20Algorithms/Dijkstra%20with%20struct.cpp) | Graphs | — | 24 |
 | [Dijkstra2D](Graphs/Shortest%20Path%20Algorithms/Dijkstra2D.cpp) | Graphs | — | 25 |
-| [Bellman (negative cycles)](Graphs/Shortest%20Path%20Algorithms/Bellman%20%28negative%20cycles%29.cpp) <sub>(does not compile yet)</sub> | Graphs | — | 26 |
-| [Bellman (find SP & return it)](Graphs/Shortest%20Path%20Algorithms/Bellman%20%28find%20SP%20&%20return%20it%29.cpp) <sub>(does not compile yet)</sub> | Graphs | — | 27 |
-| [Floyd](Graphs/Shortest%20Path%20Algorithms/Floyd.cpp) <sub>(does not compile yet)</sub> | Graphs | — | 28 |
-| [Topological Sort](Graphs/Miscellaneous%20Graphs/Topological%20Sort.cpp) <sub>(does not compile yet)</sub> | Graphs | — | 30 |
+| [Bellman (negative cycles)](Graphs/Shortest%20Path%20Algorithms/Bellman%20%28negative%20cycles%29.cpp) | Graphs | — | 26 |
+| [Bellman (find SP & return it)](Graphs/Shortest%20Path%20Algorithms/Bellman%20%28find%20SP%20&%20return%20it%29.cpp) | Graphs | — | 27 |
+| [Floyd](Graphs/Shortest%20Path%20Algorithms/Floyd.cpp) | Graphs | O(N^3) | 28 |
+| [Topological Sort](Graphs/Miscellaneous%20Graphs/Topological%20Sort.cpp) | Graphs | — | 30 |
 | [BFS 01](Graphs/Miscellaneous%20Graphs/BFS%2001.cpp) | Graphs | — | 31 |
-| [Longest Path in tree](Graphs/Miscellaneous%20Graphs/Longest%20Path%20in%20tree.cpp) <sub>(does not compile yet)</sub> | Graphs | O(2*n) | 32 |
+| [Longest Path in tree](Graphs/Miscellaneous%20Graphs/Longest%20Path%20in%20tree.cpp) | Graphs | O(2*n) | 32 |
 | [Minimum Spanning Tree (MST)](Graphs/Miscellaneous%20Graphs/Minimum%20Spanning%20Tree%20%28MST%29.cpp) | Graphs | — | 33 |
-| [Tarjan](Graphs/Miscellaneous%20Graphs/Tarjan.cpp) <sub>(does not compile yet)</sub> | Graphs | — | 34 |
+| [Tarjan](Graphs/Miscellaneous%20Graphs/Tarjan.cpp) | Graphs | — | 34 |
 | [Bits](Bits/Bits.cpp) | Bits | — | 35 |
 | [Digits](Dynamic%20Programming/Digits.cpp) | Dynamic Programming | — | 38 |
 | [Knapsack2](Dynamic%20Programming/Knapsack2.cpp) | Dynamic Programming | — | 39 |
 | [Buliding](Dynamic%20Programming/Buliding.cpp) | Dynamic Programming | — | 40 |
 | [Longest Plandrom sub-sequence with Build](Dynamic%20Programming/Longest%20Plandrom%20sub-sequence%20with%20Build.cpp) | Dynamic Programming | — | 40 |
 | [LPS lexicographically](Dynamic%20Programming/LPS%20lexicographically.cpp) | Dynamic Programming | — | 41 |
-| [Nested](Dynamic%20Programming/Nested.cpp) <sub>(does not compile yet)</sub> | Dynamic Programming | — | — |
+| [Nested](Dynamic%20Programming/Nested.cpp) | Dynamic Programming | — | — |
 | [Geometry Notes](Geometry/Geometry%20Notes.txt) | Geometry | — | 42 |
-| [General Geometry](Geometry/General%20Geometry.cpp) <sub>(does not compile yet)</sub> | Geometry | — | 43 |
+| [General Geometry](Geometry/General%20Geometry.cpp) | Geometry | — | 43 |
 | [Geometry 2D](Geometry/Geometry%202D.cpp) | Geometry | — | 43 |
 | [Hashing](Strings/Hashing.cpp) | Strings | — | 45 |
 | [Z-Function](Strings/Z-Function.cpp) | Strings | — | 46 |

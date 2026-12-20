@@ -77,7 +77,7 @@
  "compile": {
   "checked": {
    "at": "2026-12-20",
-   "commit": "0843e2390f02684123e05407249fc46b6849790c",
+   "commit": "7d63c7731df089e93ffb8b5ca2faae70e751894c",
    "command": "g++ -std=c++17 -fsyntax-only"
   },
   "snippets": {
@@ -115,12 +115,10 @@
     "compiles": true
    },
    "Dynamic Programming/Nested.cpp": {
-    "compiles": false,
-    "error": "error: redefinition of 'int n'"
+    "compiles": true
    },
    "Geometry/General Geometry.cpp": {
-    "compiles": false,
-    "error": "error: 'pointOnLine' was not declared in this scope"
+    "compiles": true
    },
    "Geometry/Geometry 2D.cpp": {
     "compiles": true
@@ -129,8 +127,7 @@
     "compiles": true
    },
    "Graphs/Graph Data structures/DSU at Groups.cpp": {
-    "compiles": false,
-    "error": "error: expected unqualified-id before 'for'"
+    "compiles": true
    },
    "Graphs/Graph Data structures/DSU.cpp": {
     "compiles": true
@@ -139,27 +136,22 @@
     "compiles": true
    },
    "Graphs/Miscellaneous Graphs/Longest Path in tree.cpp": {
-    "compiles": false,
-    "error": "error: redefinition of 'int n'"
+    "compiles": true
    },
    "Graphs/Miscellaneous Graphs/Minimum Spanning Tree (MST).cpp": {
     "compiles": true
    },
    "Graphs/Miscellaneous Graphs/Tarjan.cpp": {
-    "compiles": false,
-    "error": "error: redefinition of 'int n'"
+    "compiles": true
    },
    "Graphs/Miscellaneous Graphs/Topological Sort.cpp": {
-    "compiles": false,
-    "error": "error: redefinition of 'int n'"
+    "compiles": true
    },
    "Graphs/Shortest Path Algorithms/Bellman (find SP & return it).cpp": {
-    "compiles": false,
-    "error": "error: redefinition of 'int n'"
+    "compiles": true
    },
    "Graphs/Shortest Path Algorithms/Bellman (negative cycles).cpp": {
-    "compiles": false,
-    "error": "error: redefinition of 'int n'"
+    "compiles": true
    },
    "Graphs/Shortest Path Algorithms/Dijkstra with struct.cpp": {
     "compiles": true
@@ -171,8 +163,7 @@
     "compiles": true
    },
    "Graphs/Shortest Path Algorithms/Floyd.cpp": {
-    "compiles": false,
-    "error": "error: redefinition of 'std::vector<std::vector<long long int> > edg'"
+    "compiles": true
    },
    "Math/Big Sum and Multiply and Divisibility.cpp": {
     "compiles": true

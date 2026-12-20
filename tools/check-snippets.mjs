@@ -22,7 +22,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_FILE = path.join(ROOT, 'tools', 'site-data.json');
 const COMMAND = 'g++ -std=c++17 -fsyntax-only';
-const SKIP_DIRS = new Set(['.git', '.github', 'node_modules', '_site', 'tools', 'site', 'assets']);
+const SKIP_DIRS = new Set(['.git', '.github', 'node_modules', '_site', 'tools', 'site', 'assets', 'verify']);
 const CODE_EXT = new Set(['.cpp', '.cc', '.h', '.hpp']);
 
 function snippets() {
