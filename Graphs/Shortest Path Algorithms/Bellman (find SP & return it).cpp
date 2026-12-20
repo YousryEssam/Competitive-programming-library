@@ -13,14 +13,15 @@ struct edge{
     int a, b, cost;
 };
 const int INF = 1000000000;
-int n, m, v, t;// v start node , t target node
+int v, t;// v start node , t target node
 vector<edge> e;
 void solve(){
     vector<int> d(n, INF);
     d[v] = 0;
     vector<int> p(n, -1);
 
-    for (;;)
+    // a shortest path is simple, so n - 1 rounds are enough
+    for (int i = 0; i < n - 1; i++)
     {
         bool any = false;
         for (int j = 0; j < m; ++j)
@@ -33,6 +34,15 @@ void solve(){
                 }
         if (!any)  break;
     }
+
+    // one more round that still improves means a reachable negative cycle,
+    // so no shortest path exists (see "Bellman (negative cycles).cpp")
+    for (int j = 0; j < m; ++j)
+        if (d[e[j].a] < INF && d[e[j].b] > d[e[j].a] + e[j].cost)
+        {
+            cout << "Negative cycle reachable from " << v;
+            return;
+        }
 
     if (d[t] == INF)
         cout << "No path from " << v << " to " << t << ".";
