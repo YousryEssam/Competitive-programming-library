@@ -34,7 +34,7 @@ const TEAM = ['Yousry Essam', 'Mariam Adel', 'Mohamed Yahia'];
 const TEAM_NAME = 'NoRiskNoFun';
 const CONTEST = 'ECPC 2024';
 
-const SKIP_DIRS = new Set(['.git', '.github', 'node_modules', '_site', 'tools', 'site', 'assets']);
+const SKIP_DIRS = new Set(['.git', '.github', 'node_modules', '_site', 'tools', 'site', 'assets', 'verify']);
 const CODE_EXT = new Set(['.cpp', '.cc', '.h', '.hpp']);
 const NOTE_EXT = new Set(['.txt']);
 
