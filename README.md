@@ -122,7 +122,7 @@ node tools/build.mjs        # writes _site/
 
 ## Checking the snippets
 
-Some snippets were broken when this repository was published. Every snippet is compiled with `g++ -std=c++17 -fsyntax-only` by the compile check in `verify/`, and the site marks any snippet that still fails to compile instead of presenting it as verified. `node tools/check-snippets.mjs` re-runs the same syntax-only check and updates `tools/site-data.json`, which is where the site's compile status comes from.
+Some snippets were broken when this repository was published. `bash verify/run.sh` compiles every snippet and runs the stress and unit tests; the site marks any snippet that fails the compile check instead of presenting it as verified. `node tools/check-snippets.mjs` re-runs the same syntax-only check and updates `tools/site-data.json`, which is where the site's compile status comes from.
 
 ## Licence
 
