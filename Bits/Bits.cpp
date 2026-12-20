@@ -82,7 +82,7 @@ int numberOfOnes(int x){
 
 //IS power of 2
 
-bool is_Power_Of_Two(long long num){return (!(num & num - 1));}
+bool is_Power_Of_Two(long long num){return num > 0 && !(num & (num - 1));}
 
 
 //Turn on last consecutive zeros 
