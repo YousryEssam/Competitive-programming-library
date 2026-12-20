@@ -3,15 +3,24 @@ using namespace std;
 #define ll long long
 #define sz(x) (int)x.size()
 #define all(x) x.begin(), x.end()
-#define mem(arr, value) memset(arr, value, sizeof(arr))
 #define lOO 0x3f3f3f3f3f3f3f3f
 /////////////////////////////////////////////////////////// 
 
+// topics have to be taken in order, every lecture holds at most l time units,
+// and a lecture is scored by its free time: 0 free -> 0, <= 10 free -> -c,
+// more -> (free - 10)^2. Minimise the number of lectures, then the score.
+//
+// dp[i][cur]  = fewest lectures needed to place topics i .. n-1 when the
+//               current lecture still has cur free time
+// dp2[i][cur] = smallest score reachable on those fewest lectures
+//
+// cur never leaves 0 .. l, so the tables are (n + 1) x (l + 1).
+const int OO_DP = 1e8;
 int n, l, c;
-int mnLec;
 int ar[1009];
-int dp[1009][509];
-int dp2[1009][509];
+vector<vector<int>> dp;
+vector<vector<int>> dp2;
+
 int getVal(int x){
     if (x == 0) return x;
     if (x <= 10) return -c;
@@ -20,11 +29,14 @@ int getVal(int x){
     return x;
 }
 int minLec(int i = 0, int cur = l){
-    if (i == n) return 1;
+    if (i == n) return 1;               // the lecture being filled still counts
     int& ret = dp[i][cur];
     if (~ret)return ret;
-    ret = 1e8;
-    ret = min(ret, minLec(i + 1, l - ar[i]) + 1);
+    ret = OO_DP;
+    // close the current lecture and put topic i in a fresh one
+    if (ar[i] <= l)
+        ret = min(ret, minLec(i + 1, l - ar[i]) + 1);
+    // keep topic i in the current lecture
     if (cur >= ar[i])
         ret = min(ret, minLec(i + 1, cur - ar[i]));
     return ret;
@@ -33,9 +45,9 @@ int minCost(int i = 0, int cur = l){
     if (i >= n) return getVal(cur);
     int& ret = dp2[i][cur];
     if (~ret) return ret;
-    ret = 1e8;
+    ret = OO_DP;
     int last = dp[i][cur];
-    if (last == minLec(i + 1, l - ar[i]) + 1)
+    if (ar[i] <= l && last == minLec(i + 1, l - ar[i]) + 1)
         ret = min(ret, minCost(i + 1, l - ar[i]) + getVal(cur));
     if (cur >= ar[i] && last == minLec(i + 1, cur - ar[i]))
         ret = min(ret, minCost(i + 1, cur - ar[i]));
@@ -46,8 +58,8 @@ void solve2(int T){
         if (T > 1) cout << endl;
         cin >> l >> c;
         for (int i = 0; i < n; i++) cin >> ar[i];
-        mem(dp, -1);
-        mem(dp2, -1);
+        dp.assign(n + 1, vector<int>(l + 1, -1));
+        dp2.assign(n + 1, vector<int>(l + 1, -1));
         cout << "Case " << T++ << ":\n";
         cout << "Minimum number of lectures: " << minLec() << endl;
         cout << "Total dissatisfaction index: " << minCost() << endl;
@@ -56,6 +68,7 @@ void solve2(int T){
 
 //..........................OR....................................// 
 
+namespace alt {
 int n, l, c, v;
 vector<int> topics;
 vector<pair<int, int>> memo;
@@ -112,4 +125,4 @@ void solvee(int T)
         T++;
     }
 }
-
+}
