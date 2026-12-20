@@ -9,7 +9,7 @@ int  n , m ;
 
 
 // longest path in a tree O(2*n);
-int n, mx = 0, at = 0;
+int mx = 0, at = 0;
 vector<int>vis;
 vector<vector<int>>adj;
 void DFS(int i, int cost)
@@ -29,8 +29,8 @@ void DFS(int i, int cost)
 void solve()
 {
     cin >> n;
-    adj.resize(n + 3);
-    vis.resize(n + 3);
+    adj.assign(n + 3, {});
+    vis.assign(n + 3, 0);
     for (int i = 1; i < n; i++)
     {
         int a, b; cin >> a >> b;
@@ -40,8 +40,7 @@ void solve()
     // firist dfs 
     DFS(1, 0);
     // clar & resz vis
-    vis.clear();
-    vis.resize(n + 1, 0);
+    vis.assign(n + 3, 0);
     // reset mx 
     mx = -1;
     DFS(at, 0);
